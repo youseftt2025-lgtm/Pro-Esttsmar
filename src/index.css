@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+/* AUJ Brand & Design System 1.0 — locked authoritative visual tokens */
+@theme {
+  --color-auj-navy: #153653;
+  --color-auj-navy-dark: #0e2b45;
+  --color-auj-sidebar: #102f4b;
+  --color-auj-teal: #147f91;
+  --color-auj-teal-soft: #e6f4f6;
+  --color-auj-orange: #c74713;
+  --color-auj-orange-hover: #a93c10;
+  --color-auj-mist: #f1f5fa;
+  --color-auj-ink: #18344e;
+  --color-auj-muted: #64778a;
+  --color-auj-border: #dce5ee;
+  --color-auj-subtle: #f8fafc;
+  --color-auj-success: #16835d;
+  --color-auj-success-soft: #e7f5ef;
+  --color-auj-warning: #a96a12;
+  --color-auj-warning-soft: #fff4dc;
+  --color-auj-danger: #b93838;
+  --color-auj-danger-soft: #fcebec;
+  --color-auj-info: #2463a6;
+  --color-auj-info-soft: #eaf2fc;
+}
+
+:root {
+  --auj-navy: #153653;
+  --auj-teal: #147f91;
+  --auj-orange: #c74713;
+  --auj-mist: #f1f5fa;
+  --auj-white: #ffffff;
+
+  --auj-success: #16835d;
+  --auj-success-soft: #e7f5ef;
+  --auj-warning: #a96a12;
+  --auj-warning-soft: #fff4dc;
+  --auj-danger: #b93838;
+  --auj-danger-soft: #fcebec;
+  --auj-info: #2463a6;
+  --auj-info-soft: #eaf2fc;
+
+  --auj-ink: #18344e;
+  --auj-muted: #64778a;
+  --auj-border: #dce5ee;
+  --auj-surface-subtle: #f8fafc;
+
+  --auj-font-ar: "Noto Sans Arabic", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --auj-font-en: "Inter", system-ui, sans-serif;
+  --auj-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --auj-shadow-card: 0 2px 8px rgb(21 54 83 / 8%);
+  --auj-shadow-menu: 0 8px 18px rgb(21 54 83 / 12%);
+  --auj-shadow-modal: 0 14px 30px rgb(21 54 83 / 18%);
+}
+
+html {
+  background-color: var(--auj-mist);
+  color: var(--auj-ink);
+  scroll-behavior: smooth;
+}
+
+html[dir="rtl"] body {
+  font-family: var(--auj-font-ar);
+}
+
+html[dir="ltr"] body {
+  font-family: var(--auj-font-en);
+}
+
+.font-mono-num {
+  font-family: var(--auj-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.auj-shadow-card {
+  box-shadow: var(--auj-shadow-card);
+}
+
+.auj-shadow-menu {
+  box-shadow: var(--auj-shadow-menu);
+}
+
+.auj-shadow-modal {
+  box-shadow: var(--auj-shadow-modal);
+}
+
+.auj-ltr-isolate {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:focus-visible {
+  outline: 2px solid var(--auj-teal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom thin scrollbars inside dense tables/sidebars */
+.auj-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.auj-scroll::-webkit-scrollbar-thumb {
+  background: #c8d4df;
+  border-radius: 999px;
+}
+.auj-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

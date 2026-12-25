@@ -1,0 +1,6 @@
+{
+  "name": "AUJ — Educational Platform",
+  "description": "Bilingual (Arabic RTL / English LTR) engineering-driven educational platform preview featuring public tracks catalog, invitation-only onboarding, student portal, role-scoped staff workspaces, and domain logic aligned with AUJ Handbook v4.0.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,94 @@
+/* AUJ Brand & Design System 1.0 — approved visual tokens */
+:root {
+  /* Brand colors */
+  --auj-navy: #153653;
+  --auj-teal: #147F91;
+  --auj-orange: #C74713;
+  --auj-mist: #F1F5FA;
+  --auj-white: #FFFFFF;
+
+  /* Semantic colors */
+  --auj-success: #16835D;
+  --auj-success-soft: #E7F5EF;
+  --auj-warning: #A96A12;
+  --auj-warning-soft: #FFF4DC;
+  --auj-danger: #B93838;
+  --auj-danger-soft: #FCEBEC;
+  --auj-info: #2463A6;
+  --auj-info-soft: #EAF2FC;
+
+  /* Neutral UI */
+  --auj-ink: #18344E;
+  --auj-muted: #64778A;
+  --auj-border: #DCE5EE;
+  --auj-surface-subtle: #F8FAFC;
+
+  /* Typography */
+  --auj-font-ar: "Noto Sans Arabic", "IBM Plex Sans Arabic", sans-serif;
+  --auj-font-en: "Inter", sans-serif;
+  --auj-text-xs: 12px;
+  --auj-text-sm: 14px;
+  --auj-text-base: 16px;
+  --auj-text-lg: 18px;
+  --auj-h3: 24px;
+  --auj-h2: 32px;
+  --auj-h1: 40px;
+  --auj-line-body: 1.65;
+  --auj-line-heading: 1.25;
+
+  /* Spacing: 4px base, 8px rhythm */
+  --auj-space-1: 4px;
+  --auj-space-2: 8px;
+  --auj-space-3: 12px;
+  --auj-space-4: 16px;
+  --auj-space-6: 24px;
+  --auj-space-8: 32px;
+  --auj-space-12: 48px;
+  --auj-space-16: 64px;
+
+  /* Shape and elevation */
+  --auj-radius-sm: 8px;
+  --auj-radius-button: 12px;
+  --auj-radius-card: 16px;
+  --auj-radius-panel: 20px;
+  --auj-radius-pill: 999px;
+  --auj-shadow-card: 0 2px 8px rgb(21 54 83 / 8%);
+  --auj-shadow-menu: 0 8px 18px rgb(21 54 83 / 12%);
+  --auj-shadow-modal: 0 14px 30px rgb(21 54 83 / 18%);
+
+  /* Layout */
+  --auj-container-max: 1200px;
+  --auj-control-height: 48px;
+  --auj-touch-target: 44px;
+}
+
+/* Shared button hierarchy */
+.auj-btn {
+  min-height: var(--auj-control-height);
+  padding: 0 20px;
+  border-radius: var(--auj-radius-button);
+  border: 1px solid transparent;
+  font: 600 16px/1 var(--auj-font-ar);
+  cursor: pointer;
+  transition: background-color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.auj-btn--primary { background: var(--auj-orange); color: var(--auj-white); }
+.auj-btn--primary:hover { background: #A93C10; box-shadow: 0 4px 12px rgb(199 71 19 / 20%); }
+.auj-btn--secondary { background: var(--auj-navy); color: var(--auj-white); }
+.auj-btn--secondary:hover { background: #0E2B45; }
+.auj-btn--outline { background: var(--auj-white); color: var(--auj-navy); border-color: var(--auj-navy); }
+.auj-btn:focus-visible { outline: 2px solid var(--auj-teal); outline-offset: 3px; }
+.auj-btn:disabled, .auj-btn[aria-disabled="true"] { opacity: .42; cursor: not-allowed; }
+
+/* Shared card and form defaults */
+.auj-card { background: var(--auj-white); border: 1px solid var(--auj-border); border-radius: var(--auj-radius-card); box-shadow: var(--auj-shadow-card); padding: var(--auj-space-6); }
+.auj-input { min-height: var(--auj-control-height); width: 100%; border: 1px solid #C8D4DF; border-radius: var(--auj-radius-sm); padding: 0 14px; color: var(--auj-ink); background: var(--auj-white); font: 400 var(--auj-text-base)/1.4 var(--auj-font-ar); }
+.auj-input:focus-visible { border-color: var(--auj-teal); outline: 2px solid rgb(20 127 145 / 18%); outline-offset: 1px; }
+.auj-input[aria-invalid="true"] { border-color: var(--auj-danger); }
+
+/* Direction helpers */
+[dir="rtl"] { font-family: var(--auj-font-ar); }
+[dir="ltr"] { font-family: var(--auj-font-en); }
+.auj-code, .auj-tech-name { direction: ltr; unicode-bidi: isolate; font-family: var(--auj-font-en); }
+
+/* Breakpoints: desktop >=1200, tablet 768–1199, mobile <768 */
